@@ -1,6 +1,12 @@
 #EXTM3U
-# Source Updated: 2026-11-28 17:20:11
-# Generated At: 2026-11-28T17:25:23.810Z
+# Source Updated: 2026-11-28 17:30:10
+# Generated At: 2026-11-28T17:30:54.225Z
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250973_53025_AAS_ALTW_FC-App_1795077051519.png" group-title="Fancode",Football | Al Ahli Saudi Fc Vs Al Taawoun Fc
+https://in-mc-vod.fancode.com/mumbai/4250973_english_hls_357cacc57522237_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.fancode.com/aig/match/v1795678540540/4251118_CASACARDS_SPORTY_APP.png" group-title="Fancode",Football | Eibar Vs Burgos Cf
+https://in-mc-vod.fancode.com/mumbai/4251118_english_hls_b52a318e9f33808_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Brescia-Lions-vs-Rome-Gladiators_web.png" group-title="Fancode",Cricket | Brescia Lions Vs Rome Gladiators
 https://in-mc-vod.fancode.com/mumbai/4251151_english_hls_acdf23ee4415372_1ta-di_h264/index.m3u8
@@ -13,9 +19,6 @@ https://in-mc-vod.fancode.com/mumbai/4250914_english_hls_351938102c15430_1ta-di_
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250017_52993_PST_NOR_fc-web.jpg" group-title="Fancode",Football | Preston North End F.c. Vs Norwich City F.c.
 https://in-mc-vod.fancode.com/mumbai/4250017_english_hls_0f3078357e4413_1ta-di_h264/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250018_52993_WBA_BRI_fc-web.jpg" group-title="Fancode",Football | West Bromwich Albion F.c. Vs Bristol City F.c.
-https://in-mc-vod.fancode.com/mumbai/4250018_english_hls_063cc6e05f15313_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Andalucia-Costa-Del-Sol-Open-De-Espana_1080_x_810.jpg" group-title="Fancode",Golf | Day 3
 https://in-mc-vod.fancode.com/mumbai/4250888_english_hls_2b8e33f44e79993_1ta-di_h264/index.m3u8
