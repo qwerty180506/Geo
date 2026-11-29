@@ -1,9 +1,12 @@
 #EXTM3U
-# Source Updated: 2026-11-29 15:00:19
-# Generated At: 2026-11-29T15:09:22.122Z
+# Source Updated: 2026-11-29 15:05:18
+# Generated At: 2026-11-29T15:10:39.661Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251060_53162_DV_GG_FC-APP.jpg" group-title="Fancode",Cricket | Desert Vipers Vs Gulf Giants
 https://in-mc-vod.fancode.com/mumbai/4251060_english_hls_019900125550056_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" group-title="Fancode",Cricket | Muscat Shaheens  Women Vs Danube Titans  Women
+https://in-mc-vod.fancode.com/mumbai/4250915_english_hls_d6819fddee35729_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Andalucia-Costa-Del-Sol-Open-De-Espana_1080_x_810.jpg" group-title="Fancode",Golf | Day 4
 https://in-mc-vod.fancode.com/mumbai/4250889_english_hls_c3220f3f8e95199_1ta-di_h264/index.m3u8
