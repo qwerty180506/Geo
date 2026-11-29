@@ -670,25 +670,6 @@ export async function runMerge(env) {
     );
   }
 
-
-  // ---------------- JIOHOTSTAR LIVE EVENTS ----------------
-
-  if (files.jiohotstar_events) {
-    const jioHotstarChannels = parseJioHotstarEvents(files.jiohotstar_events);
-
-    for (
-      const [name, content]
-      of Object.entries(jioHotstarChannels)
-    ) {
-      base[name] = content;
-    }
-
-    console.log(
-      `Added ${Object.keys(jioHotstarChannels).length} JioHotstar Live Events`
-    );
-  }
-
-
   // ---------------- FINAL PLAYLIST ----------------
 
   let playlist =
