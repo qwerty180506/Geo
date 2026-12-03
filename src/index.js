@@ -1,6 +1,7 @@
 import { runFancode } from "./fancode.js";
 import { runMerge } from "./playlist.js";
 import { runFilter1080p } from "./sony.js";
+import { runChannelPlaylist } from "./geo.js";
 
 export default {
   async fetch(request, env) {
@@ -8,8 +9,9 @@ export default {
 
     try {
       await Promise.all([
-        runFancode(env),          
-        runFilter1080p(env),      
+        runFancode(env),
+        runFilter1080p(env),
+        runChannelPlaylist(env),
       ]);
 
       await runMerge(env);
@@ -18,7 +20,6 @@ export default {
         "All playlists updated successfully!!!!",
         { status: 200 }
       );
-
     } catch (e) {
       return new Response(
         "Error: " + e.toString(),
