@@ -1,6 +1,6 @@
 #EXTM3U
-# Source Updated: 2026-12-04 05:55:04
-# Generated At: 2026-12-04T05:55:20.640Z
+# Source Updated: 2026-12-04 06:00:04
+# Generated At: 2026-12-04T06:01:00.503Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251174_53172_NEP_ITA_FC-App.png" group-title="Fancode",Cricket | Nepal Vs Italy
 https://in-mc-vod.fancode.com/mumbai/4251174_english_hls_0690411d3d75945_1ta-di_h264/index.m3u8
@@ -10,3 +10,6 @@ https://in-mc-vod.fancode.com/mumbai/4251175_english_hls_358f42e95f77762_1ta-di_
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251317_53177_BHU_NEP-A_fc-app.jpg" group-title="Fancode",Cricket | Bhutan Vs Nepal A
 https://in-mc-vod.fancode.com/mumbai/4251317_english_hls_a6912d29588142_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" group-title="Fancode",Cricket | Wadi Kabir Royals Women Vs Sohar Smashers Women
+https://in-mc-vod.fancode.com/mumbai/4250918_english_hls_cc9d776a9d54220_1ta-di_h264/index.m3u8
