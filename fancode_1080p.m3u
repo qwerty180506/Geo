@@ -1,9 +1,6 @@
 #EXTM3U
-# Source Updated: 2026-12-04 07:30:07
-# Generated At: 2026-12-04T07:35:21.756Z
-
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251318_53177_THA_MDV_fc-app.jpg" group-title="Fancode",Cricket | Thailand Vs Maldives
-https://in-mc-vod.fancode.com/mumbai/4251318_english_hls_cb91e0937c56909_1ta-di_h264/index.m3u8
+# Source Updated: 2026-12-04 07:40:05
+# Generated At: 2026-12-04T07:40:30.258Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251174_53172_NEP_ITA_FC-App.png" group-title="Fancode",Cricket | Nepal Vs Italy
 https://in-mc-vod.fancode.com/mumbai/4251174_english_hls_0690411d3d75945_1ta-di_h264/index.m3u8
@@ -11,8 +8,8 @@ https://in-mc-vod.fancode.com/mumbai/4251174_english_hls_0690411d3d75945_1ta-di_
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251175_53172_NAM_UGA_FC-App.png" group-title="Fancode",Cricket | Namibia Vs Uganda
 https://in-mc-vod.fancode.com/mumbai/4251175_english_hls_358f42e95f77762_1ta-di_h264/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251317_53177_BHU_NEP-A_fc-app.jpg" group-title="Fancode",Cricket | Bhutan Vs Nepal A
-https://in-mc-vod.fancode.com/mumbai/4251317_english_hls_a6912d29588142_1ta-di_h264/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" group-title="Fancode",Cricket | Wadi Kabir Royals Women Vs Sohar Smashers Women
 https://in-mc-vod.fancode.com/mumbai/4250918_english_hls_cc9d776a9d54220_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251318_53177_THA_MDV_fc-app.jpg" group-title="Fancode",Cricket | Thailand Vs Maldives
+https://in-mc-vod.fancode.com/mumbai/4251318_english_hls_cb91e0937c56909_1ta-di_h264/index.m3u8
