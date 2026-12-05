@@ -10,8 +10,8 @@ export default {
     try {
       await Promise.all([
         runFancode(env),
-        runFilter1080p(env),
-        runChannelPlaylist(env),
+        //runFilter1080p(env),
+        //runChannelPlaylist(env),
       ]);
 
       await runMerge(env);
