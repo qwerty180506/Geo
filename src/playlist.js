@@ -5,7 +5,7 @@ const SOURCE_URLS = {
   local: "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/channels.m3u",
   sonyliv: "https://raw.githubusercontent.com/qwerty180506/Geo/refs/heads/main/sony1080p.m3u",
   sunnxt: "https://raw.githubusercontent.com/qwerty180506/Geo/refs/heads/main/sunnxt.m3u",
-  jiotv: "https://raw.githubusercontent.com/qwerty180506/Geo/refs/heads/main/geo.m3u",
+  jiotv: "https://jiobkl.ytzinadabaad.workers.dev/",
   vzy: "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u"
 };
 
