@@ -11,7 +11,7 @@ const SOURCE_URLS = {
 
 const PRIORITY_ORDER = [
   "jiotv",
-  //"jiostb",
+  "jiostb",
   //"zee5",
   "sonyliv",
   "sunnxt",
@@ -440,8 +440,8 @@ export async function runMerge(env) {
     vzy:
       parseM3U(files.vzy || ""),
 
-    /*jiostb: 
-      parseM3U(files.jiostb || ""),*/
+    jiostb: 
+      parseM3U(files.jiostb || ""),
     
     zee5: 
       parseM3U(files.zee5 || ""),
