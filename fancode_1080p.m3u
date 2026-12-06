@@ -1,9 +1,12 @@
 #EXTM3U
-# Source Updated: 2026-12-06 15:15:01
-# Generated At: 2026-12-06T15:15:30.210Z
+# Source Updated: 2026-12-06 15:20:07
+# Generated At: 2026-12-06T15:20:29.536Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251069_53162_DV_DC_FC-APP.jpg" group-title="Fancode",Cricket | Dubai Capitals Vs Desert Vipers
 https://in-mc-vod.fancode.com/mumbai/4251069_english_hls_6f109413f571623_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" group-title="Fancode",Cricket | Wadi Kabir Royals Women Vs Danube Titans  Women
 https://in-mc-vod.fancode.com/mumbai/4250923_english_hls_15fbb393fe54533_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.fancode.com/aig/match/v1795678540546/4251170_CASACARDS_SPORTY_APP.png" group-title="Fancode",Football | Castellón Vs Almería
+https://in-mc-vod.fancode.com/mumbai/4251170_english_hls_9d794d59cc20597_7ta-di_h264/index.m3u8
