@@ -1,6 +1,6 @@
 #EXTM3U
-# Source Updated: 2026-12-06 16:25:01
-# Generated At: 2026-12-06T16:25:21.130Z
+# Source Updated: 2026-12-06 16:30:02
+# Generated At: 2026-12-06T16:30:45.009Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251069_53162_DV_DC_FC-APP.jpg" group-title="Fancode",Cricket | Dubai Capitals Vs Desert Vipers
 https://in-mc-vod.fancode.com/mumbai/4251069_english_hls_6f109413f571623_1ta-di_h264/index.m3u8
@@ -10,3 +10,6 @@ https://in-mc-vod.fancode.com/mumbai/4250923_english_hls_15fbb393fe54533_1ta-di_
 
 #EXTINF:-1 tvg-logo="https://images.fancode.com/aig/match/v1795678540546/4251170_CASACARDS_SPORTY_APP.png" group-title="Fancode",Football | Castellón Vs Almería
 https://in-mc-vod.fancode.com/mumbai/4251170_english_hls_9d794d59cc20597_7ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg" group-title="Fancode",Golf | Day 4   World Feed
+https://in-mc-vod.fancode.com/mumbai/4251155_english_hls_72dc693e8037702_1ta-di_h264/index.m3u8
