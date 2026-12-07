@@ -291,7 +291,7 @@ function setGroupTitle(content, category) {
 
 // ---------------- FETCH SOURCES ----------------
 
-const SERVICE_BOUND_KEYS = new Set(["jiostb", "zee5", "hotstar"]);
+const SERVICE_BOUND_KEYS = new Set(["zee5", "hotstar"]);
 
 async function fetchSources(env) {
   const result = {};
