@@ -1,6 +1,6 @@
 #EXTM3U
-# Source Updated: 2026-12-09 14:00:02
-# Generated At: 2026-12-09T14:01:02.170Z
+# Source Updated: 2026-12-09 14:05:02
+# Generated At: 2026-12-09T14:05:21.328Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249035_53057_GGS_ALM_fc-web_1789025066292.jpg" group-title="Fancode",Football | Golgohar Sirjan Sc Vs Al Muharraq
 https://in-mc-vod.fancode.com/mumbai/4249035_english_hls_1937857a7c85048_1ta-di_h264/index.m3u8
@@ -8,14 +8,11 @@ https://in-mc-vod.fancode.com/mumbai/4249035_english_hls_1937857a7c85048_1ta-di_
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249036_53057_ARK_ALJ_fc-web_1789025066269.jpg" group-title="Fancode",Football | Fk Arkadag Vs Al Jazira
 https://in-mc-vod.fancode.com/mumbai/4249036_english_hls_b84246bce190268_1ta-di_h264/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251072_53162_SW_ADKR_FC-APP.jpg" group-title="Fancode",Cricket | Sharjah Warriorz Vs Abu Dhabi Knight Riders
+https://in-mc-vod.fancode.com/mumbai/4251072_english_hls_534c74ab7243688_1ta-di_h264/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg" group-title="Fancode",Tennis | World Feed
 https://in-mc-vod.fancode.com/mumbai/4251156_english_hls_691d0d362670550_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode",Cricket | Bihar Yoddhas Vs Chennai Kings
 https://in-mc-vod.fancode.com/mumbai/4251557_english_hls_1bd31557c953882_1ta-di_h264/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" group-title="Fancode",Badminton | Court 1
-https://in-mc-vod.fancode.com/mumbai/4251335_english_hls_0e58977cde89055_2ta-di_h264/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" group-title="Fancode",Badminton | Court 2
-https://in-mc-vod.fancode.com/mumbai/4251336_english_hls_0ba7f9398b96438_2ta-di_h264/index.m3u8
