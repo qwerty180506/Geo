@@ -1,6 +1,6 @@
 #EXTM3U
-# Source Updated: 2026-12-09 15:50:02
-# Generated At: 2026-12-09T15:55:20.520Z
+# Source Updated: 2026-12-09 16:00:02
+# Generated At: 2026-12-09T16:01:03.519Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251072_53162_SW_ADKR_FC-APP.jpg" group-title="Fancode",Cricket | Sharjah Warriorz Vs Abu Dhabi Knight Riders
 https://in-mc-vod.fancode.com/mumbai/4251072_english_hls_534c74ab7243688_1ta-di_h264/index.m3u8
@@ -11,11 +11,17 @@ https://in-mc-vod.fancode.com/mumbai/4251558_english_hls_ab3899f25284463_1ta-di_
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" group-title="Fancode",Cricket | Oca Strikers Women Vs Wadi Kabir Royals Women
 https://in-mc-vod.fancode.com/mumbai/4250925_english_hls_decb727f0360597_1ta-di_h264/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249035_53057_GGS_ALM_fc-web_1789025066292.jpg" group-title="Fancode",Football | Golgohar Sirjan Sc Vs Al Muharraq
-https://in-mc-vod.fancode.com/mumbai/4249035_english_hls_1937857a7c85048_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249033_53057_ALK_KSC_fc-web_1789025065877.jpg" group-title="Fancode",Football | Al Khaldiya Sc Vs Kuwait Sc
+https://in-mc-vod.fancode.com/mumbai/4249033_english_hls_b7f5a8fd4b31788_1ta-di_h264/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249036_53057_ARK_ALJ_fc-web_1789025066269.jpg" group-title="Fancode",Football | Fk Arkadag Vs Al Jazira
-https://in-mc-vod.fancode.com/mumbai/4249036_english_hls_b84246bce190268_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249034_53057_ALW_NAS_fc-web_1789025066228.jpg" group-title="Fancode",Football | Al Wahda Vs Pfc Nasaf
+https://in-mc-vod.fancode.com/mumbai/4249034_english_hls_954095301d24415_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249037_53057_ALN_ALF_fc-web_1789025065840.jpg" group-title="Fancode",Football | Al Nahda Club Vs Al Faisaly
+https://in-mc-vod.fancode.com/mumbai/4249037_english_hls_d955a059cf23660_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249038_53057_RAY_ALTW_fc-web_1789025066362.jpg" group-title="Fancode",Football | Al Rayyan Vs Al Taawoun Fc
+https://in-mc-vod.fancode.com/mumbai/4249038_english_hls_48935e225581756_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg" group-title="Fancode",Tennis | World Feed
 https://in-mc-vod.fancode.com/mumbai/4251156_english_hls_691d0d362670550_1ta-di_h264/index.m3u8
