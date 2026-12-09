@@ -1,9 +1,6 @@
 #EXTM3U
-# Source Updated: 2026-12-09 07:30:01
-# Generated At: 2026-12-09T07:35:22.215Z
-
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251326_53177_NEP-A_MDV_fc-app.jpg" group-title="Fancode",Cricket | Nepal A Vs Maldives
-https://in-mc-vod.fancode.com/mumbai/4251326_english_hls_ac700f12b087259_1ta-di_h264/index.m3u8
+# Source Updated: 2026-12-09 07:40:02
+# Generated At: 2026-12-09T07:40:29.569Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251182_53172_CAN_ITA_FC-App.png" group-title="Fancode",Cricket | Canada Vs Italy
 https://in-mc-vod.fancode.com/mumbai/4251182_english_hls_2a8c3f6cf363139_1ta-di_h264/index.m3u8
@@ -11,5 +8,5 @@ https://in-mc-vod.fancode.com/mumbai/4251182_english_hls_2a8c3f6cf363139_1ta-di_
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251183_53172_JSY_UGA_FC-App.png" group-title="Fancode",Cricket | Uganda Vs Jersey
 https://in-mc-vod.fancode.com/mumbai/4251183_english_hls_6b511d0f5274876_1ta-di_h264/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251325_53177_THA_BRN_fc-app.jpg" group-title="Fancode",Cricket | Thailand Vs Bahrain
-https://in-mc-vod.fancode.com/mumbai/4251325_english_hls_634819640b64819_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251326_53177_NEP-A_MDV_fc-app.jpg" group-title="Fancode",Cricket | Nepal A Vs Maldives
+https://in-mc-vod.fancode.com/mumbai/4251326_english_hls_ac700f12b087259_1ta-di_h264/index.m3u8
