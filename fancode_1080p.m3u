@@ -1,6 +1,9 @@
 #EXTM3U
-# Source Updated: 2026-12-10 02:05:02
-# Generated At: 2026-12-10T02:05:20.738Z
+# Source Updated: 2026-12-10 02:10:03
+# Generated At: 2026-12-10T02:10:29.311Z
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png" group-title="Fancode",Cricket | Australia Vs New Zealand
+https://in-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211644996_2ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251421_53183_ARG-W_CHN-W_FC-App.jpg" group-title="Fancode",Hockey | Argentina Women Vs China Women
 https://in-mc-vod.fancode.com/mumbai/4251421_english_hls_f24ee8e63392301_2ta-di_h264/index.m3u8
