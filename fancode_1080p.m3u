@@ -1,6 +1,6 @@
 #EXTM3U
-# Source Updated: 2026-12-11 17:55:02
-# Generated At: 2026-12-11T17:55:19.590Z
+# Source Updated: 2026-12-11 18:00:08
+# Generated At: 2026-12-11T18:00:58.809Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251074_53162_SW_MIE_FC-APP.jpg" group-title="Fancode",Cricket | Mi Emirates Vs Sharjah Warriorz
 https://in-mc-vod.fancode.com/mumbai/4251074_english_hls_1710677e6810476_1ta-di_h264/index.m3u8
@@ -16,3 +16,6 @@ https://in-mc-vod.fancode.com/mumbai/4251158_english_hls_40f5e24b0261888_1ta-di_
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg" group-title="Fancode",Golf | Day 1   Featured Groups
 https://in-mc-vod.fancode.com/mumbai/4250891_english_hls_330a7ed5bd70597_2ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg" group-title="Fancode",Golf | Day 1   World Feed
+https://in-mc-vod.fancode.com/mumbai/4250890_english_hls_523d92121216302_2ta-di_h264/index.m3u8
