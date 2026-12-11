@@ -1,9 +1,12 @@
 #EXTM3U
-# Source Updated: 2026-12-11 11:30:02
-# Generated At: 2026-12-11T11:35:19.148Z
+# Source Updated: 2026-12-11 11:40:02
+# Generated At: 2026-12-11T11:40:28.166Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode",Cricket | Up Challengers Vs Delhi Legends
 https://in-mc-vod.fancode.com/mumbai/4251565_english_hls_ceb620daec58345_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250987_53025_ALQ_AFF_FC-App_1795077050738.png" group-title="Fancode",Football | Al Qadsiah Fc Vs Al Fateh Sc
+https://in-mc-vod.fancode.com/mumbai/4250987_english_hls_e46cd6855327715_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" group-title="Fancode",Badminton | Court 1
 https://in-mc-vod.fancode.com/mumbai/4251343_english_hls_a328b2045444232_2ta-di_h264/index.m3u8
