@@ -1,15 +1,15 @@
 #EXTM3U
-# Source Updated: 2026-12-11 05:25:02
-# Generated At: 2026-12-11T05:25:19.905Z
-
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode",Cricket | Mumbai Xtreme Vs Chennai Kings
-https://in-mc-vod.fancode.com/mumbai/4251563_english_hls_ac4917406819146_1ta-di_h264/index.m3u8
+# Source Updated: 2026-12-11 05:30:06
+# Generated At: 2026-12-11T05:30:45.635Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png" group-title="Fancode",Cricket | Australia Vs New Zealand
 https://in-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211610989_2ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251326_53177_MDV_NEP-A_fc-web.jpg" group-title="Fancode",Cricket | Maldives Vs Nepal A
 https://in-mc-vod.fancode.com/mumbai/4251327_english_hls_d8184f4ff573669_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode",Cricket | Mumbai Xtreme Vs Chennai Kings
+https://in-mc-vod.fancode.com/mumbai/4251563_english_hls_ac4917406819146_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" group-title="Fancode",Badminton | Court 1
 https://in-mc-vod.fancode.com/mumbai/4251341_english_hls_4fd7dee48637484_2ta-di_h264/index.m3u8
