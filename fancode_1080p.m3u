@@ -1,6 +1,12 @@
 #EXTM3U
-# Source Updated: 2026-12-12 14:20:01
-# Generated At: 2026-12-12T14:25:18.574Z
+# Source Updated: 2026-12-12 14:30:01
+# Generated At: 2026-12-12T14:30:44.702Z
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode",Cricket | Bihar Yoddhas Vs Up Challengers
+https://in-mc-vod.fancode.com/mumbai/4251570_english_hls_2b8063ddb546227_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251591_53186_BHL_BSR_fc-app.png" group-title="Fancode",Kabaddi | Bharuch Lions Vs Baroda Super Raiders
+https://in-mc-vod.fancode.com/mumbai/4251591_english_hls_c99291463b9902_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251098_53163_IAI_YSG_fc-App.jpg" group-title="Fancode",Cricket | Ias Invincibles Vs Yalla Shabab Giants
 https://in-mc-vod.fancode.com/mumbai/4251098_english_hls_761db8943e19409_1ta-di_h264/index.m3u8
