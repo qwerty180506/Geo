@@ -1,9 +1,6 @@
 #EXTM3U
-# Source Updated: 2026-12-12 07:35:01
-# Generated At: 2026-12-12T07:35:18.862Z
-
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251317_53177_BHU_NEP-A_fc-web.jpg" group-title="Fancode",Cricket | Bhutan Vs Nepal A
-https://in-mc-vod.fancode.com/mumbai/4251329_english_hls_91bc58c88314168_1ta-di_h264/index.m3u8
+# Source Updated: 2026-12-12 07:40:02
+# Generated At: 2026-12-12T07:40:26.873Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251186_53172_NEP_JSY_FC-App.png" group-title="Fancode",Cricket | Jersey Vs Nepal
 https://in-mc-vod.fancode.com/mumbai/4251186_english_hls_1e95e4da4261860_1ta-di_h264/index.m3u8
@@ -16,6 +13,9 @@ https://in-mc-vod.fancode.com/mumbai/4251567_english_hls_49dd3fc74218993_1ta-di_
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251097_53163_MUT_MAT_fc-App.jpg" group-title="Fancode",Cricket | Muscat Thunderers Vs Majees Titans
 https://in-mc-vod.fancode.com/mumbai/4251097_english_hls_8fa820b77185874_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251317_53177_BHU_NEP-A_fc-web.jpg" group-title="Fancode",Cricket | Bhutan Vs Nepal A
+https://in-mc-vod.fancode.com/mumbai/4251329_english_hls_91bc58c88314168_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249871_53101_CCM_BRB_fc-Web_1792223292497.jpg" group-title="Fancode",Football | Central Coast Mariners Vs Brisbane Roar
 https://in-mc-vod.fancode.com/mumbai/4249871_english_hls_30e0a18bcc6021_1ta-di_h264/index.m3u8
