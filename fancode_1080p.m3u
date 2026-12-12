@@ -1,9 +1,6 @@
 #EXTM3U
-# Source Updated: 2026-12-12 18:15:02
-# Generated At: 2026-12-12T18:15:28.162Z
-
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg" group-title="Fancode",Tennis | World Feed
-https://in-mc-vod.fancode.com/mumbai/4251159_english_hls_132fcf6e9683437_1ta-di_h264/index.m3u8
+# Source Updated: 2026-12-12 18:20:03
+# Generated At: 2026-12-12T18:20:27.830Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png" group-title="Fancode",Cricket | South Africa Vs Bangladesh
 https://in-mc-vod.fancode.com/mumbai/4250656_english_hls_728aca479034161_1ta-di_h264/index.m3u8
@@ -19,3 +16,6 @@ https://in-mc-vod.fancode.com/mumbai/4250992_english_hls_fd6bd8aac836713_1ta-di_
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg" group-title="Fancode",Golf | Day 2   Featured Groups
 https://in-mc-vod.fancode.com/mumbai/4250893_english_hls_bb2580e56116078_2ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg" group-title="Fancode",Tennis | World Feed
+https://in-mc-vod.fancode.com/mumbai/4251159_english_hls_132fcf6e9683437_1ta-di_h264/index.m3u8
