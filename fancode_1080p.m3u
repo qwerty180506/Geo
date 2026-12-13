@@ -1,6 +1,6 @@
 #EXTM3U
-# Source Updated: 2026-12-13 09:30:02
-# Generated At: 2026-12-13T09:40:26.387Z
+# Source Updated: 2026-12-13 09:45:02
+# Generated At: 2026-12-13T09:45:28.331Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251100_53163_MAT_YSG_fc-App.jpg" group-title="Fancode",Cricket | Majees Titans Vs Yalla Shabab Giants
 https://in-mc-vod.fancode.com/mumbai/4251100_english_hls_ca0babcf4120379_1ta-di_h264/index.m3u8
@@ -10,6 +10,9 @@ https://in-mc-vod.fancode.com/mumbai/4251331_english_hls_c169d4677f32219_1ta-di_
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode",Cricket | Up Challengers Vs Mumbai Xtreme
 https://in-mc-vod.fancode.com/mumbai/4251572_english_hls_42fadeab2f58465_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251076_53162_MIE_DC_FC-APP.jpg" group-title="Fancode",Cricket | Mi Emirates Vs Dubai Capitals
+https://in-mc-vod.fancode.com/mumbai/4251076_english_hls_d72976d2df73464_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" group-title="Fancode",Badminton | Finals
 https://in-mc-vod.fancode.com/mumbai/4251347_english_hls_4b0ed6241b36070_2ta-di_h264/index.m3u8
