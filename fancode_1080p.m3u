@@ -1,9 +1,6 @@
 #EXTM3U
-# Source Updated: 2026-12-13 10:45:01
-# Generated At: 2026-12-13T10:45:27.361Z
-
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251101_53163_IAI_ROS_fc-App.jpg" group-title="Fancode",Cricket | Ias Invincibles Vs Royal Oman Stallions
-https://in-mc-vod.fancode.com/mumbai/4251101_english_hls_3357fabd3358626_1ta-di_h264/index.m3u8
+# Source Updated: 2026-12-13 10:50:02
+# Generated At: 2026-12-13T10:50:26.531Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251323_53177_BRN_NEP-A_fc-web.jpg" group-title="Fancode",Cricket | Bahrain Vs Nepal A
 https://in-mc-vod.fancode.com/mumbai/4251331_english_hls_c169d4677f32219_1ta-di_h264/index.m3u8
@@ -13,6 +10,9 @@ https://in-mc-vod.fancode.com/mumbai/4251572_english_hls_42fadeab2f58465_1ta-di_
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251076_53162_MIE_DC_FC-APP.jpg" group-title="Fancode",Cricket | Mi Emirates Vs Dubai Capitals
 https://in-mc-vod.fancode.com/mumbai/4251076_english_hls_d72976d2df73464_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251101_53163_IAI_ROS_fc-App.jpg" group-title="Fancode",Cricket | Ias Invincibles Vs Royal Oman Stallions
+https://in-mc-vod.fancode.com/mumbai/4251101_english_hls_3357fabd3358626_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" group-title="Fancode",Badminton | Finals
 https://in-mc-vod.fancode.com/mumbai/4251347_english_hls_4b0ed6241b36070_2ta-di_h264/index.m3u8
