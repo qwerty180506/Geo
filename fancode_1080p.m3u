@@ -1,12 +1,6 @@
 #EXTM3U
-# Source Updated: 2026-12-13 06:20:02
-# Generated At: 2026-12-13T06:20:26.318Z
-
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251100_53163_MAT_YSG_fc-App.jpg" group-title="Fancode",Cricket | Majees Titans Vs Yalla Shabab Giants
-https://in-mc-vod.fancode.com/mumbai/4251100_english_hls_ca0babcf4120379_1ta-di_h264/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" group-title="Fancode",Badminton | Finals
-https://in-mc-vod.fancode.com/mumbai/4251347_english_hls_4b0ed6241b36070_2ta-di_h264/index.m3u8
+# Source Updated: 2026-12-13 06:25:01
+# Generated At: 2026-12-13T06:25:18.667Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png" group-title="Fancode",Cricket | Australia Vs New Zealand
 https://in-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211696300_2ta-di_h264/index.m3u8
@@ -22,6 +16,12 @@ https://in-mc-vod.fancode.com/mumbai/4251330_english_hls_23d5db61d878684_1ta-di_
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode",Cricket | Chennai Kings Vs Bengaluru Thunders
 https://in-mc-vod.fancode.com/mumbai/4251571_english_hls_4b9e0ef7b954769_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251100_53163_MAT_YSG_fc-App.jpg" group-title="Fancode",Cricket | Majees Titans Vs Yalla Shabab Giants
+https://in-mc-vod.fancode.com/mumbai/4251100_english_hls_ca0babcf4120379_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" group-title="Fancode",Badminton | Finals
+https://in-mc-vod.fancode.com/mumbai/4251347_english_hls_4b0ed6241b36070_2ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/JK-Tyre_fc-web_1796994868748.jpg" group-title="Fancode",Motorsports | Ctr Jk Tyre Incrc
 https://in-mc-vod.fancode.com/mumbai/4251348_english_hls_744230c64c6486_1ta-di_h264/index.m3u8
