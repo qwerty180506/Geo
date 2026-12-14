@@ -1,6 +1,6 @@
 #EXTM3U
-# Source Updated: 2026-12-14 05:15:01
-# Generated At: 2026-12-14T05:16:16.434Z
+# Source Updated: 2026-12-14 05:20:02
+# Generated At: 2026-12-14T05:20:27.682Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249534_53075_SAU-W_WA-W_fc-web.jpg" group-title="Fancode",Cricket | South Australian Scorpions Vs Western Australia Women
 https://in-mc-vod.fancode.com/mumbai/4249534_english_hls_1221dbdfe429564_1ta-di_h264/index.m3u8
@@ -10,3 +10,6 @@ https://in-mc-vod.fancode.com/mumbai/4251190_english_hls_56fdf5ad2663639_1ta-di_
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251191_53172_NEP_CAN_FC-App.png" group-title="Fancode",Cricket | Canada Vs Nepal
 https://in-mc-vod.fancode.com/mumbai/4251191_english_hls_089ea29b2234382_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode",Cricket | Bengaluru Thunders Vs Mumbai Xtreme
+https://in-mc-vod.fancode.com/mumbai/4251575_english_hls_0d860677c252538_1ta-di_h264/index.m3u8
