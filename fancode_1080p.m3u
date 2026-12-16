@@ -1,6 +1,12 @@
 #EXTM3U
-# Source Updated: 2026-12-16 05:25:02
-# Generated At: 2026-12-16T05:25:18.626Z
+# Source Updated: 2026-12-16 05:30:02
+# Generated At: 2026-12-16T05:30:44.130Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251667_53193_BRN_MDV_fc-app.png" group-title="Fancode",Cricket | Bahrain Vs Maldives
 https://in-mc-vod.fancode.com/mumbai/4251667_english_hls_187470027c66900_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode",Cricket | Up Challengers Vs Bengaluru Thunders
+https://in-mc-vod.fancode.com/mumbai/4251583_english_hls_70cac7f71087013_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Kakinada-Premier-League-Auction-2026-Web.png" group-title="Fancode",Live Events | Auction
+https://in-mc-vod.fancode.com/mumbai/4251316_english_hls_ee31f6403f53976_1ta-di_h264/index.m3u8
