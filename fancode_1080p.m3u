@@ -1,15 +1,15 @@
 #EXTM3U
-# Source Updated: 2026-12-17 19:25:01
-# Generated At: 2026-12-17T19:25:18.550Z
+# Source Updated: 2026-12-17 19:30:02
+# Generated At: 2026-12-17T19:30:43.709Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png" group-title="Fancode",Cricket | West Indies Women Vs Pakistan Women
 https://in-mc-vod.fancode.com/mumbai/4251264_english_hls_1d8db238139892_7ta-di_h264/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251108_53163_MUT_ROS_fc-App.jpg" group-title="Fancode",Cricket | Muscat Thunderers Vs Royal Oman Stallions
-https://in-mc-vod.fancode.com/mumbai/4251108_english_hls_e8b32a9b0f13575_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251504_53185_AND_TFE_FC-App.png" group-title="Fancode",Football | Fc Andorra Vs Tenerife
 https://in-mc-vod.fancode.com/mumbai/4251504_english_hls_18ca770ad475561_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251505_53185_CDZ_SPG_FC-App.png" group-title="Fancode",Football | Cadiz Vs Sporting De Gijón
 https://in-mc-vod.fancode.com/mumbai/4251505_english_hls_8ebc1daff686398_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" group-title="Fancode",Hockey | Spain Vs Belgium
+https://in-mc-vod.fancode.com/mumbai/4251361_english_hls_fe188ccccc87613_2ta-di_h264/index.m3u8
