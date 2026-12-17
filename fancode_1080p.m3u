@@ -1,6 +1,6 @@
 #EXTM3U
-# Source Updated: 2026-12-17 14:00:02
-# Generated At: 2026-12-17T14:05:19.435Z
+# Source Updated: 2026-12-17 14:10:03
+# Generated At: 2026-12-17T14:10:27.007Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251107_53163_MAT_IAI_fc-App.jpg" group-title="Fancode",Cricket | Majees Titans Vs Ias Invincibles
 https://in-mc-vod.fancode.com/mumbai/4251107_english_hls_db3c2a8a464125_1ta-di_h264/index.m3u8
@@ -10,3 +10,6 @@ https://in-mc-vod.fancode.com/mumbai/4251587_english_hls_cd60abd5c663790_1ta-di_
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251650_53191_JWK_BHW_FC-App.png" group-title="Fancode",Cricket | Jwala Kings Vs Bhagwanpur Heroes
 https://in-mc-vod.fancode.com/mumbai/4251650_english_hls_f68a559da058810_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251076_53162_MIE_DC_FC-WEB.jpg" group-title="Fancode",Cricket | Mi Emirates Vs Dubai Capitals
+https://in-mc-vod.fancode.com/mumbai/4251080_english_hls_6be27b12a758623_1ta-di_h264/index.m3u8
