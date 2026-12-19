@@ -6,7 +6,8 @@ const SOURCE_URLS = {
   sonyliv: "https://raw.githubusercontent.com/qwerty180506/Geo/refs/heads/main/sony1080p.m3u",
   sunnxt: "https://raw.githubusercontent.com/qwerty180506/Geo/refs/heads/main/sunnxt.m3u",
   jiotv: "https://plugxaura.app/stb/playlist.php",
-  vzy: "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u"
+  vzy: "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u",
+  hotstar: "https://premiumplugx.com/notimp/hot/hot.php?playlist=1"
 };
 
 const PRIORITY_ORDER = [
@@ -15,7 +16,7 @@ const PRIORITY_ORDER = [
   //"zee5",
   "sonyliv",
   "sunnxt",
-  //"hotstar",
+  "hotstar",
   "vzy"
 ];
 
