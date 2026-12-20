@@ -1,6 +1,9 @@
 #EXTM3U
-# Source Updated: 2026-12-20 17:50:01
-# Generated At: 2026-12-20T17:50:25.714Z
+# Source Updated: 2026-12-20 17:55:02
+# Generated At: 2026-12-20T17:55:19.138Z
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png" group-title="Fancode",Cricket | West Indies Women Vs Pakistan Women
+https://in-mc-vod.fancode.com/mumbai/4251265_english_hls_5b5547c61b37766_7ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Final_Web.jpg" group-title="Fancode",Cricket | Gulf Giants Vs Abu Dhabi Knight Riders
 https://in-mc-vod.fancode.com/mumbai/4251082_english_hls_fa11d404c820516_1ta-di_h264/index.m3u8
@@ -17,8 +20,11 @@ https://in-mc-vod.fancode.com/mumbai/4247734_english_hls_2ab0b0743d65657_1ta-di_
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247736_53004_ALA_ELC_FC-App.png" group-title="Fancode",Football | Deportivo Alaves Vs Elche Cf
 https://in-mc-vod.fancode.com/mumbai/4247736_english_hls_73d39d881744511_1ta-di_h264/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://images.fancode.com/aig/match/v1797164445601/4251624_CASACARDS_SPORTY_APP.png" group-title="Fancode",Football | Sporting De Gijón Vs Leganes
+https://in-mc-vod.fancode.com/mumbai/4251624_english_hls_1fa90e2dd648277_7ta-di_h264/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251435_53183_SPA-W_NED-W_FC-WEB.jpg" group-title="Fancode",Hockey | Spain Women Vs Netherlands Women
 https://in-mc-vod.fancode.com/mumbai/4251435_english_hls_498120f3e253661_2ta-di_h264/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247729_53004_CEV_ATM_FC-App.png" group-title="Fancode",Football | Rc Celta Vs Atletico De Madrid
-https://in-mc-vod.fancode.com/mumbai/4247729_english_hls_0b6d4423cc18554_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Golf-old.jpg" group-title="Fancode",Golf | Ny Vs Atl
+https://in-mc-vod.fancode.com/mumbai/4250622_english_hls_a7eb4b2d0d92810_1ta-di_h264/index.m3u8
