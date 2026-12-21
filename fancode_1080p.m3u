@@ -1,6 +1,12 @@
 #EXTM3U
-# Source Updated: 2026-12-21 08:05:01
-# Generated At: 2026-12-21T08:05:18.950Z
+# Source Updated: 2026-12-21 08:10:02
+# Generated At: 2026-12-21T08:10:26.278Z
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251274_53175_STA_HEA_fc-app_1797426128081.jpg" group-title="Fancode",Cricket | Melbourne Stars Vs Brisbane Heat
+https://in-mc-vod.fancode.com/mumbai/4251274_english_hls_fdeb4c1c1959729_7ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249879_53101_MAC_CCM_fc-Web_1792223292650.jpg" group-title="Fancode",Football | Macarthur Vs Central Coast Mariners
+https://in-mc-vod.fancode.com/mumbai/4249879_english_hls_42f029035054022_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251200_53172_CAN_UGA_FC-App.png" group-title="Fancode",Cricket | Canada Vs Uganda
 https://in-mc-vod.fancode.com/mumbai/4251200_english_hls_fc7962e09763969_1ta-di_h264/index.m3u8
