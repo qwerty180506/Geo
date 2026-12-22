@@ -311,7 +311,7 @@ async function fetchSources(env) {
       const headers = {
         "Cache-Control": "no-cache",
         "Pragma": "no-cache",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",
+        "User-Agent": "OTT Navigator/1.7.4.1 (Linux;Android 11; en; 1tas50z)",
       };
 
       const fetchUrl = url.includes("raw.githubusercontent.com")
