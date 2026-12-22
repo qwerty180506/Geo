@@ -5,7 +5,7 @@ const SOURCE_URLS = {
   local: "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/channels.m3u",
   sonyliv: "https://raw.githubusercontent.com/qwerty180506/Geo/refs/heads/main/sony1080p.m3u",
   sunnxt: "https://raw.githubusercontent.com/qwerty180506/Geo/refs/heads/main/sunnxt.m3u",
-  jiotv: "https://plugxaura.app/jiotv/playlist.php",
+  jiotv: "https://premiumplugx.live/jiotv/playlist.php",
   vzy: "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u",
   hotstar: "https://premiumplugx.com/notimp/hot/hot.php?playlist=1"
 };
@@ -293,7 +293,7 @@ function setGroupTitle(content, category) {
 
 // ---------------- FETCH SOURCES ----------------
 
-const SERVICE_BOUND_KEYS = new Set(["zee5", "hotstar"]);
+const SERVICE_BOUND_KEYS = new Set(["zee5"]);
 
 async function fetchSources(env) {
   const result = {};
@@ -301,8 +301,7 @@ async function fetchSources(env) {
   const sourceUrls = {
     ...SOURCE_URLS,
     jiostb: env.JIOSTB_URL,
-    zee5: env.ZEE5_URL,
-    hotstar: env.HOTSTAR_URL,
+    zee5: env.ZEE5_URL
   };
 
   for (const [key, url] of Object.entries(sourceUrls)) {
