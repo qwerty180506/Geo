@@ -87,7 +87,6 @@ const WANTED_MAP = {
   "Win TV": "News",
   "Polimer News": "News",
   "Thanthi TV": ["News", "jioplus2"],
-  "Malaimurasu Seithigal": "News",
   "Puthiya Thalimurai": ["News", "jioplus2"],
   "Velicham Tv": "News",
   "Raj News 24x7": ["News", "jioplus2"],
