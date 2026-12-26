@@ -1,6 +1,12 @@
 #EXTM3U
-# Source Updated: 2026-12-26 15:02:01
-# Generated At: 2026-12-26T15:05:20.340Z
+# Source Updated: 2026-12-26 15:10:02
+# Generated At: 2026-12-26T15:10:28.204Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251690_53196_FRT_BLS_fc-App.jpg" group-title="Fancode",Cricket | Fortune Vs Blue Star
 https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250032_52993_BLK_BIR_fc-web.jpg" group-title="Fancode",Football | Blackburn Rovers F.c. Vs Birmingham City F.c.
+https://in-mc-vod.fancode.com/mumbai/4250032_english_hls_b7466131379173_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg" group-title="Fancode",Football | Peterborough United Vs Wycombe Wanderers
+https://in-mc-vod.fancode.com/mumbai/4249808_english_hls_da46e3f2be75131_1ta-di_h264/index.m3u8
