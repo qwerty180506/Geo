@@ -1,6 +1,6 @@
 #EXTM3U
-# Source Updated: 2026-12-27 08:58:01
-# Generated At: 2026-12-27T09:05:20.164Z
+# Source Updated: 2026-12-27 09:10:02
+# Generated At: 2026-12-27T09:10:27.638Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" group-title="Fancode",Cricket | South Africa Vs England
 https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31755798_1ta-di_h264/index.m3u8
@@ -10,3 +10,6 @@ https://in-mc-vod.fancode.com/mumbai/4251280_english_hls_ad752d62b997409_7ta-di_
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249881_53101_MLC_AFC_fc-Web_1792223292254.jpg" group-title="Fancode",Football | Melbourne City Vs Auckland
 https://in-mc-vod.fancode.com/mumbai/4249881_english_hls_e64675073576642_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249882_53101_ADL_CCM_fc-Web_1792223294390.jpg" group-title="Fancode",Football | Adelaide United Vs Central Coast Mariners
+https://in-mc-vod.fancode.com/mumbai/4249882_english_hls_80c6ad0ab443209_1ta-di_h264/index.m3u8
