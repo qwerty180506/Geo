@@ -8,7 +8,7 @@ const SOURCE_URLS = {
   jiotv: "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/geo.m3u",
   vzy: "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/vzy.m3u",
   hotstar: "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/geohoster.m3u",
-  hotstar_events: "https://ambani-mere-dash-pe.rtxcric.workers.dev/playlist.m3u"
+  hotstar_events: "https://ambani-ka-4k-adsfree.rtxcric.workers.dev/playlist.m3u"
 };
 
 const PRIORITY_ORDER = [
