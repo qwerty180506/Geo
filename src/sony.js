@@ -102,13 +102,13 @@ const countChannels = (s) => (s.match(/^#EXTINF/gm) || []).length;
 
 function buildChannelList(data) {
   const referer = "https://allinonereborn2.online/";
-  const userAgent =
-    "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36";
+  const userAgent = "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36";
 
-  const kodiHeaders =
-    `#KODIPROP:inputstream.adaptive.stream_headers=` +
-    `Referer=${encodeURIComponent(referer)}&` +
-    `User-Agent=${encodeURIComponent(userAgent)}`;
+  const kodiHeaders = [
+    `#KODIPROP:inputstream.adaptive.stream_headers=Referer=${encodeURIComponent(referer)}`,
+    `#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=${encodeURIComponent(userAgent)}`
+  ].join("\n");
+
 
   const lines = [];
   let count = 0;
