@@ -165,43 +165,16 @@ function parseM3U(content) {
       continue;
     }
 
+    // Preserve all metadata lines.
     if (line.startsWith("#")) {
       buffer.push(line);
       continue;
     }
 
-    let finalBuffer = [...buffer];
-
-    // Extract KODIPROP Cookie if present.
-
-    let cookieValue = null;
-
-    finalBuffer = finalBuffer.filter(tag => {
-      if (
-        tag.startsWith(
-          "#KODIPROP:inputstream.adaptive.stream_headers="
-        )
-      ) {
-        const headerContent = tag.replace(
-          "#KODIPROP:inputstream.adaptive.stream_headers=",
-          ""
-        );
-
-        if (headerContent.startsWith("Cookie=")) {
-          cookieValue = headerContent.replace("Cookie=", "");
-        }
-
-        return false;
-      }
-
-      return true;
-    });
-
     // Extract channel name.
-
     let name = null;
 
-    for (const tag of finalBuffer) {
+    for (const tag of buffer) {
       if (tag.startsWith("#EXTINF")) {
         const commaIdx = tag.lastIndexOf(",");
 
@@ -212,10 +185,9 @@ function parseM3U(content) {
       }
     }
 
-    // Store channel.
-
+    // Store channel with all original metadata.
     if (name) {
-      channels[name] = [...finalBuffer, line].join("\n");
+      channels[name] = [...buffer, line].join("\n");
     }
 
     buffer = [];
@@ -223,7 +195,6 @@ function parseM3U(content) {
 
   return channels;
 }
-
 
 // ---------------- SAFE MATCH ----------------
 
@@ -732,35 +703,13 @@ export async function runMerge(env) {
 
   // ---------------- FANCODE ----------------
 
-  if (files.fancode) {
-    const fancodeLines = files.fancode
-      .split(/\r?\n/)
-      .map(x => x.trim())
-      .filter(Boolean);
-
-    for (let i = 0; i < fancodeLines.length; i++) {
-      const line = fancodeLines[i];
-
-      if (
-        line.startsWith("#EXTINF") &&
-        i + 1 < fancodeLines.length
-      ) {
-        const urlLine = fancodeLines[i + 1];
-
-        if (urlLine.startsWith("#")) {
-          continue;
-        }
-
-        base[`Fancode_${i}`] =
-          line + "\n" + urlLine;
-
-        i++;
-      }
-    }
-
-    console.log("Added Fancode events");
+if (sources.fancode) {
+  for (const [name, content] of Object.entries(sources.fancode)) {
+    base[`Fancode_${name}`] = content;
   }
 
+  console.log("Added Fancode events");
+}
 
   // ---------------- SONYLIV LIVE EVENTS ----------------
 
