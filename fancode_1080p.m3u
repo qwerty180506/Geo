@@ -1,12 +1,15 @@
 #EXTM3U
-# Source Updated: 2027-01-01 14:50:02
-# Generated At: 2027-01-01T14:55:19.808Z
+# Source Updated: 2027-01-01 14:58:19
+# Generated At: 2027-01-01T15:00:58.400Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251699_53196_SER_BLS_fc-App.jpg" group-title="Fancode",Cricket | Seven Rings Vs Blue Star
 https://in-mc-vod.fancode.com/mumbai/4251699_english_hls_f28c40c86c68721_1ta-di_h264/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250035_52993_MLW_WOL_fc-web.jpg" group-title="Fancode",Football | Millwall F.c. Vs Wolverhampton Wanderers F.c.
-https://in-mc-vod.fancode.com/mumbai/4250035_english_hls_3670996e4549042_1ta-di_h264/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251008_53025_NEOM_AAS_FC-App_1795077050676.png" group-title="Fancode",Football | Neom Sc Vs Al Ahli Saudi Fc
 https://in-mc-vod.fancode.com/mumbai/4251008_english_hls_d865afcceb15879_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250036_52993_WRX_BOL_fc-web.jpg" group-title="Fancode",Football | Wrexham A.f.c. Vs Bolton Wanderers
+https://in-mc-vod.fancode.com/mumbai/4250036_english_hls_cfbb8322be80923_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Mini_Match_Card-2.png" group-title="Fancode",Football | Accrington Stanley Vs Shrewsbury Town
+https://in-mc-vod.fancode.com/mumbai/4250004_english_hls_de98c2075149167_1ta-di_h264/index.m3u8
