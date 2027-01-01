@@ -1,9 +1,12 @@
 #EXTM3U
-# Source Updated: 2027-01-01 13:46:06
-# Generated At: 2027-01-01T13:55:19.358Z
+# Source Updated: 2027-01-01 13:58:07
+# Generated At: 2027-01-01T14:00:54.748Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251699_53196_SER_BLS_fc-App.jpg" group-title="Fancode",Cricket | Seven Rings Vs Blue Star
 https://in-mc-vod.fancode.com/mumbai/4251699_english_hls_f28c40c86c68721_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250035_52993_MLW_WOL_fc-web.jpg" group-title="Fancode",Football | Millwall F.c. Vs Wolverhampton Wanderers F.c.
 https://in-mc-vod.fancode.com/mumbai/4250035_english_hls_3670996e4549042_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251008_53025_NEOM_AAS_FC-App_1795077050676.png" group-title="Fancode",Football | Neom Sc Vs Al Ahli Saudi Fc
+https://in-mc-vod.fancode.com/mumbai/4251008_english_hls_d865afcceb15879_1ta-di_h264/index.m3u8
