@@ -1,9 +1,12 @@
 #EXTM3U
-# Source Updated: 2027-01-01 07:50:02
-# Generated At: 2027-01-01T07:55:19.554Z
+# Source Updated: 2027-01-01 07:58:01
+# Generated At: 2027-01-01T08:00:54.772Z
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251285_53175_REN_SIX_fc-app_1797426126823.jpg" group-title="Fancode",Cricket | Sydney Sixers Vs Melbourne Renegades
 https://in-mc-vod.fancode.com/mumbai/4251285_english_hls_f7bcc6aca390044_7ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251698_53196_CIB_WAL_fc-App.jpg" group-title="Fancode",Cricket | Citizens Bank Vs Walton
 https://in-mc-vod.fancode.com/mumbai/4251698_english_hls_23cdd4f5e571809_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249888_53101_SYW_MAC_fc-Web_1792223292310.jpg" group-title="Fancode",Football | Western Sydney Wanderers Vs Macarthur
+https://in-mc-vod.fancode.com/mumbai/4249888_english_hls_385ce4217062855_1ta-di_h264/index.m3u8
